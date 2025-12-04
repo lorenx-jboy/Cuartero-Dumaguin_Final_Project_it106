@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSRMS - Staff Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/csrms/assets/css/staff.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <style>
+        /* SW2 Sidebar */
+        #sidebar-wrapper {
+            width: 260px;
+            background-color: #f8f9fa;
+            min-height: 100vh;
+            position: fixed;
+        }
+        #sidebar-wrapper .list-group-item {
+            border: none;
+            padding: 15px 20px;
+            color: #0d1b3e;
+            transition: all 0.2s;
+        }
+        #sidebar-wrapper .list-group-item:hover {
+            background-color: #e0e7ff;
+            color: #0d1b3e;
+        }
+        #sidebar-wrapper .list-group-item.active {
+            background-color: #0d1b3e;
+            color: #fff;
+            font-weight: bold;
+        }
+        #page-content-wrapper {
+            margin-left: 260px;
+            width: calc(100% - 260px);
+        }
+        .sidebar-heading {
+            font-size: 1.5rem;
+            text-align: center;
+            padding: 20px;
+            background-color: #0d1b3e;
+            color: #fff;
+            font-weight: bold;
+        }
+        /* Theme T2 – Modern Blue Cards */
+        .card.theme-t2 {
+            background-color: #e9f0fb;
+            border-radius: 10px;
+            border: 1px solid #cfe0fc;
+        }
+        .card.theme-t2 h3 {
+            color: #0d1b3e;
+        }
+    </style>
+</head>
+<body>
+<div class="d-flex" id="wrapper">
+   <!-- Sidebar -->
+    <div class="border-end bg-white" id="sidebar-wrapper">
+        <div class="sidebar-heading">
+            <img src="/csrms/assets/images/csrcms_logo.png" alt="CSRMS Logo" class="img-fluid mb-2" style="max-height:50px;">
+            <strong>CSRMS</strong>
+        </div>
+        <div class="list-group list-group-flush">
+            <a href="/csrms/public/staff/dashboard.php" class="list-group-item list-group-item-action active">
+                <i class="bi bi-speedometer2 me-2"></i>Dashboard
+            </a>
+
+            <a href="/csrms/public/staff/church_records/church_records.php" class="list-group-item list-group-item-action bg-light">
+                <i class="bi bi-journal-text me-2"></i>Church Records
+                <br><small class="ms-4 text-muted">Baptism & Confirmation</small>
+            </a>
+            <a href="/csrms/public/staff/request_status.php" class="list-group-item list-group-item-action bg-light">
+                <i class="bi bi-person-plus me-2"></i>Request status
+            </a>
+            <a href="/csrms/public/staff/request_other_church.php" class="list-group-item list-group-item-action bg-light">
+                <i class="bi bi-building me-2"></i>Request from Other Church
+            </a>
+            <a href="/csrms/public/staff/church_records/incoming_requests.php" 
+                class="list-group-item list-group-item-action bg-light">
+                <i class="bi bi-inbox me-2"></i> Incoming Requests
+            </a>
+            <a href="/csrms/public/staff/church_records/my_sent_records.php" class="list-group-item list-group-item-action bg-light">
+                    <i class="bi bi-folder2-open me-2"></i>My Sent Records
+                </a>
+                
+                    <!-- New Receive File Link -->
+            <a href="/csrms/public/staff/church_records/receive_file.php" class="list-group-item list-group-item-action bg-light">
+                <i class="bi bi-download me-2"></i>Receive File
+            </a>
+
+            <a href="/csrms/public/staff/account_settings.php" class="list-group-item list-group-item-action bg-light">
+                <i class="bi bi-gear me-2"></i>Account Settings
+            </a>
+        </div>
+
+        <div class="position-absolute bottom-0 mb-3 w-100 text-center">
+            <div class="p-2 bg-light">Staff Member<br><small>Staff</small></div>
+            <a href="/csrms/public/logout.php" class="btn btn-outline-dark mt-2 w-75">Logout</a>
+        </div>
+    </div>
+
+    <!-- Page content -->
+    <div id="page-content-wrapper" class="w-100 p-4">
